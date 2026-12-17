@@ -1,0 +1,23 @@
+Votre terminal de paiement encaisse chaque vente. Son contrat, lui, encaisse aussi un peu chaque mois.
+
+Je pense aux boutiques, cafés et restaurants : un terminal loué, une caisse avec son logiciel, parfois une maintenance à part. Signés à l'ouverture, rarement relus depuis.
+
+L'angle mort : on regarde le total des frais bancaires. Rarement le contrat qui les fixe.
+
+Trois signes que c'est votre cas :
+→ Vous ne savez pas quand votre location de terminal se termine.
+→ Votre relevé mélange frais par transaction et frais fixes mensuels.
+→ Terminal et caisse ont chacun leur contrat de maintenance.
+
+Le scénario classique : vous voulez changer de solution en janvier. La location court encore, le préavis est passé, et rendre le matériel a un coût.
+
+Dans le carrousel, 5 lignes à mettre face à vos relevés réels, sans aucun outil : engagement, préavis, frais par transaction, frais de sortie, doublons. Avec des exemples à montants fictifs.
+
+Volpi, notre agent IA, extrait ces clauses de vos contrats, place échéances et préavis dans votre agenda et repère les doublons. Il ne décide pas à votre place : il rend visible ce que vous ne lisez pas.
+
+Combien vos contrats mal suivis vous coûtent-ils chaque année ? Faites le calcul en 2 minutes :
+https://www.volpidoc.com/calculateur-roi?utm_source=linkedin&utm_medium=social&utm_campaign=vrai-cout&utm_content=vd_li_16-terminal-paiement
+
+Julien
+
+#Commerce #TPE #Contrats
