@@ -1,0 +1,14 @@
+Vos contrats sont confidentiels. Où vont-ils quand vous les importez ?
+
+Un contrat, ce sont vos prix, vos conditions, vos engagements. Le confier à un outil sans poser de questions, c'est faire confiance à l'aveugle.
+
+Mon conseil, quel que soit l'outil que vous choisissez : avant le premier import, posez trois questions à l'éditeur. Où mes documents sont-ils stockés ? Sont-ils chiffrés ? Servent-ils à entraîner une IA ? Et demandez des réponses écrites, pas des promesses orales.
+
+Chez Volpidoc, les documents importés sont chiffrés au repos (AES-256). Volpi, notre agent IA, les lit pour vous : il ne décide pas à votre place, il rend visible ce que vous ne lisez pas. Vos documents restent les vôtres.
+
+Combien vos angles morts vous coûtent-ils ?
+https://www.volpidoc.com/calculateur-roi?utm_source=linkedin&utm_medium=social&utm_campaign=shorts&utm_content=vd_sh_19
+
+Julien
+
+#Confidentialité #TPE #PME

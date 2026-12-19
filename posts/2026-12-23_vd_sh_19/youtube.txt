@@ -1,0 +1,8 @@
+TITRE: Vos contrats sont confidentiels : où vont‑ils ? #Shorts
+DESCRIPTION: Vos contrats contiennent vos prix, vos clauses et vos engagements : avant de les confier à un outil, la question de leur destination est légitime. Trois questions à poser à tout éditeur avant le premier import : où mes documents sont-ils stockés, sont-ils chiffrés, servent-ils à entraîner une IA ? Exigez des réponses écrites, pas des promesses orales. Chez Volpidoc, les documents importés sont chiffrés au repos (AES-256).
+Série « Volpi en action » de Volpidoc.
+👉 Calculez ce que vos angles morts vous coûtent : https://www.volpidoc.com/calculateur-roi?utm_source=youtube&utm_medium=social&utm_campaign=shorts&utm_content=vd_sh_19
+📅 Une démo de 15 à 30 min avec Julien, fondateur de Volpidoc : https://www.volpidoc.com/rdv?utm_source=youtube&utm_medium=social&utm_campaign=shorts&utm_content=vd_sh_19
+Volpidoc est une aide à la lecture, ni courtier ni conseil juridique.
+#confidentialité #TPE #PME
+TAGS: confidentialité,contrats,données d'entreprise,chiffrement,sécurité des documents,logiciel de gestion des contrats,TPE,PME,Volpidoc
